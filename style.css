@@ -1,0 +1,283 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+  background: #f9fafb;
+
+  color: #333;
+
+}
+
+/* Header */
+
+header {
+
+  background: #2563eb;
+
+  padding: 15px 30px;
+
+  color: #fff;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+nav .logo {
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+}
+
+nav .nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+}
+
+nav .nav-links li {
+
+  margin-left: 20px;
+
+}
+
+nav .nav-links a {
+
+  text-decoration: none;
+
+  color: #fff;
+
+  font-weight: bold;
+
+  transition: color 0.3s;
+
+}
+
+nav .nav-links a:hover {
+
+  color: #dbeafe;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  text-align: center;
+
+  padding: 50px 20px;
+
+  background: #e0f2fe;
+
+}
+
+.hero .profile-pic {
+
+  border-radius: 50%;
+
+  width: 150px;
+
+  margin-bottom: 15px;
+
+}
+
+.hero h2 {
+
+  font-size: 28px;
+
+  margin: 10px 0;
+
+}
+
+.hero p {
+
+  margin: 10px 0;
+
+  color: #555;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  margin-top: 15px;
+
+  padding: 10px 20px;
+
+  background: #2563eb;
+
+  color: #fff;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition: background 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #1d4ed8;
+
+}
+
+/* Sections */
+
+.section {
+
+  padding: 50px 20px;
+
+  text-align: center;
+
+}
+
+.section h2 {
+
+  margin-bottom: 20px;
+
+  color: #111;
+
+}
+
+.skills-list {
+
+  list-style: none;
+
+}
+
+.skills-list li {
+
+  background: #dbeafe;
+
+  margin: 8px auto;
+
+  padding: 10px;
+
+  width: 250px;
+
+  border-radius: 8px;
+
+}
+
+/* Projects */
+
+.projects {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+
+}
+
+.project-card {
+
+  background: #fff;
+
+  padding: 20px;
+
+  width: 250px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s;
+
+}
+
+.project-card:hover {
+
+  transform: scale(1.05);
+
+}
+
+/* Contact Form */
+
+form {
+
+  max-width: 400px;
+
+  margin: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+form input, form textarea {
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+}
+
+form button {
+
+  border: none;
+
+  cursor: pointer;
+
+}
+
+#form-status {
+
+  margin-top: 10px;
+
+  font-weight: bold;
+
+  color: green;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 15px;
+
+  background: #2563eb;
+
+  color: #fff;
+
+  margin-top: 30px;
+
+}
